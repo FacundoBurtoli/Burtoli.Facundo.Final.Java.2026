@@ -1,0 +1,4 @@
+tipo;dni;nombre;apellido;email;telefono;nacimiento;genero;estadoCivil;datos propios
+Empleado;30111222;Ana;Gomez;ana@mail.com;1122334455;1990-05-10;FEMENINO;SOLTERO;1;1000000.0;SISTEMAS;1100000000
+Cliente;35222333;Marta;Alvarez;marta@mail.com;1144556677;1995-08-20;FEMENINO;SOLTERO;2;NUEVO;50000.0;2026-12-14;AL_DIA
+Estudiante;40111222;Luis;Perez;luis@mail.com;1133445566;2001-03-02;MASCULINO;SOLTERO;3;1;Programacion;1;Universidad Tecnologica Nacional;UTN;8.5;0

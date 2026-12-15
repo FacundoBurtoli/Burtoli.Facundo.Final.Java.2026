@@ -1,0 +1,5 @@
+Listado de personas: Todos
+----------------------------------------------------------
+Persona{dni=30111222, nombre=Ana, apellido=Gomez, email=ana@mail.com, telefono=1122334455, fechaNacimiento=1990-05-10, genero=FEMENINO, estadoCivil=SOLTERO} Empleado{legajoEmp=1, sueldo=1000000.0, sector=SISTEMAS, contactoEmergencia=1100000000}
+Persona{dni=35222333, nombre=Marta, apellido=Alvarez, email=marta@mail.com, telefono=1144556677, fechaNacimiento=1995-08-20, genero=FEMENINO, estadoCivil=SOLTERO} Cliente{idCliente=2, categoriaCliente=NUEVO, limiteCredito=50000.0, fechaUltimaCompra=2026-12-14, estadoCuenta=AL_DIA}
+Persona{dni=40111222, nombre=Luis, apellido=Perez, email=luis@mail.com, telefono=1133445566, fechaNacimiento=2001-03-02, genero=MASCULINO, estadoCivil=SOLTERO} Estudiante{legajoEst=3, carrera=Programacion, promedio=8.5, cantMateriasAprobadas=0}
